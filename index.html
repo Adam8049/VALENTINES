@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Will you be my Valentine?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="grain"></div>
+    <div class="glow"></div>
+  </div>
+
+  <main class="wrap" aria-live="polite">
+    <section class="card" id="card">
+      <div class="badge">💌</div>
+
+      <h1 class="reveal r1" id="question">
+        Will you be my Valentine, <span id="nameTarget">[NAME]</span>?
+      </h1>
+      <p class="sub reveal r2" id="subline">No pressure… but also yes pressure 😌</p>
+
+      <div class="btnRow reveal r3">
+        <button class="btn yes" id="yesBtn" type="button">Yes 💖</button>
+        <button class="btn no" id="noBtn" type="button">No 😐</button>
+      </div>
+
+      <p class="hint reveal r4" id="hint">Tip: “No” is a dangerous button.</p>
+    </section>
+
+    <!-- Celebration overlay -->
+    <section class="celebrate" id="celebrate" aria-hidden="true">
+      <div class="heartGate" aria-hidden="true">
+        <div class="half left"></div>
+        <div class="half right"></div>
+        <div class="heartCore"></div>
+      </div>
+
+      <div class="celebrateInner">
+
+        <h2 class="big reveal2" id="bigTitle">Yessss <span id="nameTarget2">[NAME]</span>!! 💘</h2>
+        <p class="small reveal2 delay1" id="finalLine">
+          You just made <span id="fromName1">[FROM]</span> extremely happy.
+        </p>
+
+        <div class="photoCard reveal2 delay2">
+          <div class="note">
+            <div class="title">Message</div>
+            <div class="msg" id="finalMsg">
+              <span id="typewriter"></span><span class="caret">|</span>
+            </div>
+          </div>
+
+          <div class="photo">
+            <img id="photo" src="img/Image (5).jpg" alt="A cute photo"
+                 onerror="this.style.display='none'; this.parentElement.classList.add('noimg');" />
+            <div class="fallback">
+              <div class="emoji">🫶</div>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn reset reveal2 delay3" id="resetBtn" type="button">Replay ✨</button>
+      </div>
+
+      <canvas id="confetti"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
